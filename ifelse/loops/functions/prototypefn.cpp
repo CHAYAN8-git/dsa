@@ -1,0 +1,13 @@
+#include<iostream>
+using namespace std;
+int main()
+{
+    void fun();
+    fun();
+    return 0;
+}
+void fun()
+{
+    cout<<"Hello";
+}
+//Ab order matter nahi kar ra after using prototype

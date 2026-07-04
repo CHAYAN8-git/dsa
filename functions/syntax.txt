@@ -1,0 +1,9 @@
+(return type)=><void/int/float/bool> function_name(int a/float b/bool c)
+{
+    //functionbody
+}
+eg => int fn(int a)
+{
+    //code 
+    return a;
+}

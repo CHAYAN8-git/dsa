@@ -1,0 +1,68 @@
+Ques : Given an array of size n+1 consisting of integers from 1 to n . One of the elements is duplicate in the array . Find that duplicate element .
+Method 1= Brute force (Worst Time complexity)
+int arr[n+1] 
+arr[8]= {6,1,2,3,4,,2,7,5}
+We will compare the very first element with each and every element ,after it 
+for eg if 6=1 then 
+6=2
+6=3
+6=4 and so on....
+so no.of total operation will be 7+6+5+4+3....=24 operations in total 
+now lets discuss another improvized method of this 
+
+let us consider the same array 
+arr[8]= {6,3,2,4,1,,7,1,5}
+so we will create an another vector (empty vector) named as int check initializing with 0 at each index
+how it will work 
+if 1st element is 6 then go to 6th index and change the zero to one(0->1)
+(0 hai toh 1 kardo)
+and if its already 1 you got the element total operations will be 8 i.e equal to size 
+so if the array is bigger you will require more operation
+say 10000 element ka array so you,ll require 10000 operations in this method but prolly in * of the previous method which is not efficient 
+so this method is better in terms of time complexity
+but but,,
+In terms of space complexity this is not the best method we can use
+******(TIME COMPLEXITY COMPARISON ON DIFFERENT DEVICES )*******
+METHOD 1 =>13TH GEN I9 
+METHOD 2 =>TTH GEN I3
+So if different code is running on differnt devices let say a code with better time complexity is running on old and slow device and code with worst time complexiy is running on the latest and faster device so no matter what the time complexity is, code will prolly execute faster on the latest device ..
+Time complexity has nothing to do with hardware
+Now, if we talk about space complexity of the second method we aremaking aan extra array which is not space efficient
+sO second method is time efficient but not space efficient ...
+Now lets discuss method 3 (Math method )
+best one 
+int sum =0;
+for(int i =0 ;i<=n;i++)
+{
+    sum = sum+arr[i];
+    
+}
+arr[8]= {6,3,2,4,1,,7,1,5}
+sum =29
+no of ops for now =7
+int n =arr.size()-1;
+int s =n*(n+1)/2;
+s=28 
+cout<<sum-s;
+(Note====>These are not random numbers 1 to n )
+Time efficient 
+space efficient as well ... 
+(*****TIME COMPLEXITY CAN ONLY BE CALCULATED ON THE SAME PROGRAMMING DEVICE******)
+
+
+
+(NOTATIONS )={Big Oh =its an upper bound }
+
+Some formulas/rules to calculate / evaluate tc
+***O(n/k)= O(n);
+***O(n+/-k = n)
+5n^3 + 6n = n^3 ONLY
+Generalized version => O(k1x^n +- k2 x^n-3)= O(x^n)
+
+
+
+
+
+
+
+

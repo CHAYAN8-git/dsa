@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <div 
+      style="
+      font-size: 30px;
+        width: 300px;
+        height: 300px;
+        border: 2px solid black;
+        border-top-width: 0px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-around;
+        align-items: center;
+      "
+    >
+      <p>fun()</p>
+      <div style="width: 100%; height: 0px; border: 2px solid black"></div>
+      <p>gun()</p>
+      <div style="width: 100%; height: 0px; border: 2px solid black"></div>
+
+      <p>main()</p>
+    </div>
+    <h1>Call stack  </h1>
+    <p>Firstly main() will get called automatically when u hit run program it will then call gun() , Now gun() will start get executing but fun will get called before whole gun is executed and then it will execute fun completely and will return from where it is called and finally back to main() </p>
+  </body>
+</html>

@@ -1,0 +1,3 @@
+fixed size
+contiguous memory allocation 
+copying even if we use vector time and space inefficient as it create new array when space gets full and we want to push another element
